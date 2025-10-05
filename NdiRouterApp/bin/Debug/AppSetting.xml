@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Setting>
+    <DstName>RouterOut</DstName>
+
+    <DefaultIndex>0</DefaultIndex>
+
+    <IpAddr>127.0.0.1</IpAddr>
+    <PortNo>61001</PortNo>
+
+    <SrcSetting>
+        <ResourceName> (Test Pattern)</ResourceName>
+        <DisplayName>"Test1"</DisplayName>
+        <Xpt>0001</Xpt>
+    </SrcSetting>
+    <SrcSetting>
+        <ResourceName> (Test Pattern 3)</ResourceName>
+        <DisplayName>"Test3"</DisplayName>
+        <Xpt>0003</Xpt>
+    </SrcSetting>
+</Setting>
+
+

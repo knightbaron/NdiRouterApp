@@ -1,0 +1,52 @@
+﻿<Window x:Class="NdiRouterApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:NdiRouterApp"
+        mc:Ignorable="d"
+        Loaded="Window_Loaded"
+        Closing="Window_Closing"
+        Closed="Window_Closed"
+        ResizeMode="CanMinimize"
+        Title="NdiRoutingApp" Height="360" Width="760" Cursor="">
+    <Grid>
+
+        <Canvas Margin="50,20,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" Width="642" Height="120">
+            <Label Content="送信名称" Canvas.Left="0" Canvas.Top="0" Width="150" Height="50" FontSize="20" HorizontalContentAlignment="Left" VerticalContentAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+            <Label x:Name="Dst_Label" Content="----" Canvas.Left="150" Canvas.Top="00" Width="490" Height="50" FontSize="20" BorderBrush="Black" BorderThickness="1" HorizontalContentAlignment="Left" VerticalContentAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+
+            <Label Content="UDP制御可否" Canvas.Left="0" Canvas.Top="70" Width="150" Height="40" FontSize="16" HorizontalContentAlignment="Left" VerticalContentAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+            <Label x:Name="ControlUdp_Label" Content="不可" Canvas.Left="150" Canvas.Top="70" Width="70" Height="40" FontSize="16" BorderBrush="Black" BorderThickness="1" HorizontalContentAlignment="Left" VerticalContentAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+
+            <Label Content="IPアドレス" Canvas.Left="250" Canvas.Top="70" Width="80" Height="40" FontSize="16" HorizontalContentAlignment="Left" VerticalContentAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+            <Label x:Name="UdpIpAddr_Label" Content="---.---.---.---" Canvas.Left="330" Canvas.Top="70" Width="130" Height="40" FontSize="16" BorderBrush="Black" BorderThickness="1" HorizontalContentAlignment="Left" VerticalContentAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+
+            <Label Content="ポート番号" Canvas.Left="480" Canvas.Top="70" Width="100" Height="40" FontSize="16" HorizontalContentAlignment="Left" VerticalContentAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+            <Label x:Name="UdpPortNo_Label" Content="-----" Canvas.Left="580" Canvas.Top="70" Width="60" Height="40" FontSize="16" BorderBrush="Black" BorderThickness="1" HorizontalContentAlignment="Left" VerticalContentAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+        </Canvas>
+
+        <Canvas Margin="50,170,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" Width="642" Height="150">
+
+            <local:CustomButton x:Name="Src1_Button" Background="Gray" Tag="0" Content="----" Canvas.Left="0" Canvas.Top="0" Width="140" Height="60" FontSize="24"  HorizontalAlignment="Left" VerticalAlignment="Top" Click="SrcSelect_Click"/>
+            <local:CustomButton x:Name="Src2_Button" Background="Gray" Tag="1" Content="----" Canvas.Left="170" Canvas.Top="0" Width="140" Height="60" FontSize="24"  HorizontalAlignment="Left" VerticalAlignment="Top" Click="SrcSelect_Click"/>
+            <local:CustomButton x:Name="Src3_Button" Background="Gray" Tag="2" Content="----" Canvas.Left="340" Canvas.Top="0" Width="140" Height="60" FontSize="24"  HorizontalAlignment="Left" VerticalAlignment="Top" Click="SrcSelect_Click"/>
+            <local:CustomButton x:Name="Src4_Button" Background="Gray" Tag="3" Content="----" Canvas.Left="504" Canvas.Top="0" Width="140" Height="60" FontSize="24"  HorizontalAlignment="Left" VerticalAlignment="Top" Click="SrcSelect_Click"/>
+
+            <Label Content="選択リソース" Canvas.Left="0" Canvas.Top="80" Width="150" Height="50" FontSize="20" HorizontalContentAlignment="Left" VerticalContentAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+            <Label x:Name="SelectSrc_Label" Content="----" Canvas.Left="150" Canvas.Top="80" Width="490" Height="50" FontSize="20" BorderBrush="Black" BorderThickness="1" HorizontalContentAlignment="Left" VerticalContentAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+
+        </Canvas>
+
+        <!--<Canvas Margin="50,320,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" Width="642" Height="362">
+            <Border Canvas.Left="0" Canvas.Top="0" Width="642" Height="362" BorderBrush="Black" BorderThickness="1"/>
+            
+            <Image x:Name="Output_Image" Canvas.Left="1" Canvas.Top="1" Width="640" Height="360" HorizontalAlignment="Left" VerticalAlignment="Top" Stretch="Uniform"/>
+            <Label x:Name="OutputExist_Label" Content="表示設定なし" Canvas.Left="1" Canvas.Top="1" FontSize="36" Width="640" Height="360" Background="White" HorizontalContentAlignment="Center" VerticalContentAlignment="Center"/>
+            <MediaElement x:Name="Output_MediaElement" Canvas.Left="1" Canvas.Top="1" Width="640" Height="360"/>
+        </Canvas>-->
+
+
+
+    </Grid>
+</Window>
